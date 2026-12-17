@@ -35,85 +35,85 @@ export default function Performances() {
                       <h3>It never starts, Thus, It never ends<br />Font de la Mare de Déu</h3>
                   </div>
               </Link>
-              <Link href="performances/merging-costume-voice-transcendence/konstfack">
+              <Link href="performances/waiting-for-crescent-moon/bio-aspen">
                   <div className="item">
                       <Image
-                          alt="transcendence-1"
-                          src={performances1}
+                          alt="Waiting for the crescent moon at Bio Aspen"
+                          src={bioAspen}
                       />
-                      <h3>A merging of Costumes, Voice & Transcendence <br />at Vita havet, Konstfack</h3>
-                  </div>
-              </Link>
-              <Link href="performances/merging-costume-voice-transcendence/panncentralen">
-                  <div className="item">
-                      <Image
-                          alt="transcendence-2"
-                          src={performances2}
-                      />
-                      <h3>A merging of Costumes, Voice & Transcendence <br />at Panncentralen , Gustavsbergskonsthall </h3>
-                  </div>
-              </Link>
-              <Link href="performances/merging-costume-voice-transcendence/fashion-for-good">
-              <div className="item">
-                  <Image
-                      alt="transcendence-3"
-                      src={performances3}
-                  />
-                  <h3>A merging of Costumes, Voice & Transcendence <br />at Fashion for good Museum  </h3>
-              </div>
-              </Link>
-              <Link href="performances/her">
-                  <div className="item">
-                      <Image
-                          alt="transcendence-1"
-                          src={performances4}
-                      />
-                      <h3>Her <br />at Not Quite</h3>
-                  </div>
-              </Link>
-              <Link href="performances/her/ranas">
-                  <div className="item">
-                      <Image
-                          alt="transcendence-2"
-                          src={performances5}
-                      />
-                      <h3>Her <br />at Rånäs slott</h3>
-                  </div>
-              </Link>
-              <Link href="performances/him">
-                  <div className="item">
-                      <Image
-                          alt="transcendence-3"
-                          src={performances6}
-                      />
-                      <h3>Him <br />at Dotdotdot</h3>
-                  </div>
-              </Link>
-              <Link href="performances/waiting-for-crescent-moon">
-                  <div className="item">
-                      <Image
-                          alt="transcendence-3"
-                          src={crescentMoon}
-                      />
-                      <h3><br />Waiting for the crescent moon</h3>
+                      <h3>Waiting for the crescent moon <br />at Bio Aspen</h3>
                   </div>
               </Link>
               <Link href="performances/hdk">
                   <div className="item">
                       <Image
-                          alt="transcendence-3"
+                          alt="Waiting for the crescent moon at Handen"
                           src={hdk}
                       />
                       <h3>Waiting for the crescent moon<br />at Handen Terminalen Konst</h3>
                   </div>
               </Link>
-              <Link href="performances/waiting-for-crescent-moon/bio-aspen">
+              <Link href="performances/waiting-for-crescent-moon">
                   <div className="item">
                       <Image
-                          alt="transcendence-3"
-                          src={bioAspen}
+                          alt="Waiting for the crescent moon"
+                          src={crescentMoon}
                       />
-                      <h3>Waiting for the crescent moon <br />at Bio Aspen</h3>
+                      <h3><br />Waiting for the crescent moon</h3>
+                  </div>
+              </Link>
+              <Link href="performances/him">
+                  <div className="item">
+                      <Image
+                          alt="Him"
+                          src={performances6}
+                      />
+                      <h3>Him <br />at Dotdotdot</h3>
+                  </div>
+              </Link>
+              <Link href="performances/her/ranas">
+                  <div className="item">
+                      <Image
+                          alt="Her at Rånäs"
+                          src={performances5}
+                      />
+                      <h3>Her <br />at Rånäs slott</h3>
+                  </div>
+              </Link>
+              <Link href="performances/her">
+                  <div className="item">
+                      <Image
+                          alt="Her at Not Quite"
+                          src={performances4}
+                      />
+                      <h3>Her <br />at Not Quite</h3>
+                  </div>
+              </Link>
+              <Link href="performances/merging-costume-voice-transcendence/fashion-for-good">
+              <div className="item">
+                  <Image
+                      alt="A merging of Costumes, Voice and Transcendence at Fashion for Good"
+                      src={performances3}
+                  />
+                  <h3>A merging of Costumes, Voice & Transcendence <br />at Fashion for good Museum  </h3>
+              </div>
+              </Link>
+              <Link href="performances/merging-costume-voice-transcendence/panncentralen">
+                  <div className="item">
+                      <Image
+                          alt="A merging of Costumes, Voice and Transcendence at Gustavsberg"
+                          src={performances2}
+                      />
+                      <h3>A merging of Costumes, Voice & Transcendence <br />at Panncentralen , Gustavsbergskonsthall </h3>
+                  </div>
+              </Link>
+              <Link href="performances/merging-costume-voice-transcendence/konstfack">
+                  <div className="item">
+                      <Image
+                          alt="A merging of Costumes, Voice and Transcendence at Konstfack"
+                          src={performances1}
+                      />
+                      <h3>A merging of Costumes, Voice & Transcendence <br />at Vita havet, Konstfack</h3>
                   </div>
               </Link>
           </div>

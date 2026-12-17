@@ -23,6 +23,15 @@ export default function Works() {
                       <h3>It never starts, Thus, It never ends<br />Font de la Mare de Déu</h3>
                   </div>
               </Link>
+              <Link href="works/it-never-starts-thus-it-never-ends">
+                  <div className="item">
+                      <Image
+                          alt="It never starts, Thus, It never ends"
+                          src={neverStarts}
+                      />
+                      <h3><br />It never starts, Thus, It never ends</h3>
+                  </div>
+              </Link>
               <Link href="works/moon">
                   <div className="item">
                       <Image
@@ -75,15 +84,6 @@ export default function Works() {
                           src={performances6}
                       />
                       <h3>The item series,<br />photographs</h3>
-                  </div>
-              </Link>
-              <Link href="works/it-never-starts-thus-it-never-ends">
-                  <div className="item">
-                      <Image
-                          alt="It never starts, Thus, It never ends"
-                          src={neverStarts}
-                      />
-                      <h3><br />It never starts, Thus, It never ends</h3>
                   </div>
               </Link>
           </div>
