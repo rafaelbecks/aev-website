@@ -8,6 +8,7 @@ import performances4 from '../../../public/assets/works/works4.jpg'
 import performances5 from '../../../public/assets/works/works5.jpg'
 import performances6 from '../../../public/assets/works/works6.jpg'
 import neverStarts from '../../../public/assets/works/never-starts/2.jpg'
+import neverStartsFont from '../../../public/assets/works/never-starts-font/1.jpg'
 
 export default function Works() {
   return (
@@ -74,13 +75,21 @@ export default function Works() {
               <Link href="works/it-never-starts-thus-it-never-ends">
                   <div className="item">
                       <Image
-                          alt="transcendence-1"
+                          alt="It never starts, Thus, It never ends"
                           src={neverStarts}
                       />
                       <h3><br />It never starts, Thus, It never ends</h3>
                   </div>
               </Link>
-              <div className="item"/>
+              <Link href="works/it-never-starts-font">
+                  <div className="item">
+                      <Image
+                          alt="It never starts, Thus, It never ends, Font de la Mare de Déu"
+                          src={neverStartsFont}
+                      />
+                      <h3>It never starts, Thus, It never ends<br />Font de la Mare de Déu</h3>
+                  </div>
+              </Link>
               <div className="item"/>
           </div>
           <br /><br />

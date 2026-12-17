@@ -10,6 +10,8 @@ import performances6 from '../../../public/assets/performances/transcendence-6.j
 import crescentMoon from '../../../public/assets/performances/crescent-moon/video-thumbnail.jpg'
 import bioAspen from '../../../public/assets/performances/crescent-moon/bio-aspen/principal.jpg'
 import hdk from '../../../public/assets/collaborations/puta/handen3.jpg'
+import pearlnecklace from '../../../public/assets/pearlnecklace.jpg'
+import neverStartsFont from '../../../public/assets/performances/it-never-starts-font/poster.jpg'
 
 export default function Performances() {
   return (
@@ -98,6 +100,26 @@ export default function Performances() {
                           src={bioAspen}
                       />
                       <h3>Waiting for the crescent moon <br />at Bio Aspen</h3>
+                  </div>
+              </Link>
+          </div>
+          <div className="performances">
+              <Link href="performances/pearlnecklace">
+                  <div className="item">
+                      <Image
+                          alt="The Pearlnecklace"
+                          src={pearlnecklace}
+                      />
+                      <h3>The Pearlnecklace<br />”Jag klättrade ner i Ráns säng”</h3>
+                  </div>
+              </Link>
+              <Link href="performances/it-never-starts-font">
+                  <div className="item">
+                      <Image
+                          alt="It never starts, Thus, It never ends"
+                          src={neverStartsFont}
+                      />
+                      <h3>It never starts, Thus, It never ends<br />Font de la Mare de Déu</h3>
                   </div>
               </Link>
           </div>

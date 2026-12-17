@@ -2,7 +2,6 @@ import Image from 'next/image';
 import Link from "next/link";
 
 import performances1 from '../../../public/assets/collaborations/1.jpg'
-import performances2 from '../../../public/assets/collaborations/2.jpg'
 import performances3 from '../../../public/assets/collaborations/3.jpeg'
 import currentObsession from '../../../public/assets/collaborations/current-obsession/1.jpg'
 import putadeamor from '../../../public/assets/collaborations/puta/putadeamor.jpg'
@@ -14,57 +13,43 @@ export default function Collaborations() {
                 <Link href="collaborations/pomodoro">
                     <div className="item">
                         <Image
-                            alt="transcendence-1"
+                            alt="Á cue: pomodoro"
                             src={performances1}
                         />
                         <h3>Á cue: pomodoro <br />with John Claesson.</h3>
                     </div>
                 </Link>
-                <Link href="collaborations/spring">
-                    <div className="item">
-                        <Image
-                            alt="transcendence-2"
-                            src={performances2}
-                        />
-                        <h3>I ́ve decided spring is a bore<br />at Kulturhuset</h3>
-                    </div>
-                </Link>
                 <Link href="collaborations/quooriem">
                     <div className="item">
                         <Image
-                            alt="transcendence-3"
+                            alt="Quööriem"
                             src={performances3}
                         />
                         <h3>Quööriem<br />at Eric Ericssonhallen</h3>
                     </div>
                 </Link>
-            </div>
-            <div className="performances">
                 <Link href="collaborations/current-obsession">
                     <div className="item">
                         <Image
-                            alt="transcendence-1"
+                            alt="Current Obsession"
                             src={currentObsession}
                         />
                         <h3>Current Obsession <br />The Placeholder Issue Chapter 1</h3>
                     </div>
                 </Link>
-                <Link href="collaborations/rafael">
+            </div>
+            <div className="performances">
+                <Link href="collaborations/elida-y-rafa">
                     <div className="item">
                         <Image
-                            alt="transcendence-1"
+                            alt="Elida y Rafa"
                             src={putadeamor}
                         />
-                        <h3>Collaboration <br />with Rafael Becerra.</h3>
+                        <h3>Elida y Rafa</h3>
                     </div>
                 </Link>
-                <div className="performances" />
-                <div className="performances" />
-                <div className="performances" />
-                <div className="performances" />
-                <div className="performances" />
-                <div className="performances" />
-                <div className="performances" />
+                <div className="item" />
+                <div className="item" />
             </div>
         </div>
     )
