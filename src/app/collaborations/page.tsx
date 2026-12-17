@@ -10,6 +10,15 @@ export default function Collaborations() {
     return (
         <div className="performances-container">
             <div className="performances">
+                <Link href="collaborations/elida-y-rafa">
+                    <div className="item">
+                        <Image
+                            alt="Elida y Rafa"
+                            src={putadeamor}
+                        />
+                        <h3>Elida y Rafa</h3>
+                    </div>
+                </Link>
                 <Link href="collaborations/pomodoro">
                     <div className="item">
                         <Image
@@ -37,19 +46,6 @@ export default function Collaborations() {
                         <h3>Current Obsession <br />The Placeholder Issue Chapter 1</h3>
                     </div>
                 </Link>
-            </div>
-            <div className="performances">
-                <Link href="collaborations/elida-y-rafa">
-                    <div className="item">
-                        <Image
-                            alt="Elida y Rafa"
-                            src={putadeamor}
-                        />
-                        <h3>Elida y Rafa</h3>
-                    </div>
-                </Link>
-                <div className="item" />
-                <div className="item" />
             </div>
         </div>
     )

@@ -69,11 +69,8 @@ export default function ElidaYRafa() {
                   <br /><br />
                   Amanda Elida Varhaugvik and Rafael Becerra present Puta de Amor, a collaboration that crosses song, sound experimentation and musical traditions from Venezuela and Scandinavia. The project began in Stockholm during a period of migration and uncertainty and continued taking shape in Buenos Aires, exploring the meeting of different geographies, languages and musical traditions. In Buenos Aires the duo played two concerts, at Lalalá and Casa.Ele.Jardin.
                   <br /><br />
-                  La Fare, a preview of the album Puta de Amor, takes its name from Norwegian slang that means to let go. Its rhythm is born from the Afro-Venezuelan quitiplás. Produced and recorded by Juan Ibarlucía at Territorio.
-                  <br /><br />
                   <a href="https://open.spotify.com/track/4i4LykChghTXkfXcpkt5di" target="_blank">Olvidarlo on Spotify</a><br />
                   <a href="https://open.spotify.com/track/1EQubO50CgYaAR7ENCxUH1" target="_blank">La Fare on Spotify</a><br />
-                  <a href="https://urort.p3.no/track/elida-y-rafa/la-fare" target="_blank">La Fare on NRK P3 Urørt</a><br />
                   <a href="https://waitingforthecrescentmoon.bandcamp.com/album/waiting-for-the-crescent-moon" target="_blank">Waiting for the Crescent Moon vinyl</a><br />
                   <a href="https://open.spotify.com/intl-es/album/17xKlJhzp4hqle0uRsscjq?si=am_T3dCNTFaWbM_mvuwCOg" target="_blank">Waiting for the Crescent Moon on Spotify</a><br /><br />
                 </p>
