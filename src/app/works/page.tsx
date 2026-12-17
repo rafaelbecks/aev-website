@@ -14,6 +14,15 @@ export default function Works() {
   return (
       <div className="performances-container">
           <div className="performances">
+              <Link href="works/it-never-starts-font">
+                  <div className="item">
+                      <Image
+                          alt="It never starts, Thus, It never ends, Font de la Mare de Déu"
+                          src={neverStartsFont}
+                      />
+                      <h3>It never starts, Thus, It never ends<br />Font de la Mare de Déu</h3>
+                  </div>
+              </Link>
               <Link href="works/moon">
                   <div className="item">
                       <Image
@@ -41,8 +50,6 @@ export default function Works() {
                       <h3>Georgina,<br />mixed media</h3>
                   </div>
               </Link>
-          </div>
-          <div className="performances">
               <Link href="works/lay">
                   <div className="item">
                       <Image
@@ -70,8 +77,6 @@ export default function Works() {
                       <h3>The item series,<br />photographs</h3>
                   </div>
               </Link>
-          </div>
-          <div className="performances">
               <Link href="works/it-never-starts-thus-it-never-ends">
                   <div className="item">
                       <Image
@@ -81,16 +86,6 @@ export default function Works() {
                       <h3><br />It never starts, Thus, It never ends</h3>
                   </div>
               </Link>
-              <Link href="works/it-never-starts-font">
-                  <div className="item">
-                      <Image
-                          alt="It never starts, Thus, It never ends, Font de la Mare de Déu"
-                          src={neverStartsFont}
-                      />
-                      <h3>It never starts, Thus, It never ends<br />Font de la Mare de Déu</h3>
-                  </div>
-              </Link>
-              <div className="item"/>
           </div>
           <br /><br />
       </div>

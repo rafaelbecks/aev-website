@@ -17,6 +17,24 @@ export default function Performances() {
   return (
       <div className="performances-container">
           <div className="performances">
+              <Link href="performances/pearlnecklace">
+                  <div className="item">
+                      <Image
+                          alt="The Pearlnecklace"
+                          src={pearlnecklace}
+                      />
+                      <h3>The Pearlnecklace<br />”Jag klättrade ner i Ráns säng”</h3>
+                  </div>
+              </Link>
+              <Link href="performances/it-never-starts-font">
+                  <div className="item">
+                      <Image
+                          alt="It never starts, Thus, It never ends"
+                          src={neverStartsFont}
+                      />
+                      <h3>It never starts, Thus, It never ends<br />Font de la Mare de Déu</h3>
+                  </div>
+              </Link>
               <Link href="performances/merging-costume-voice-transcendence/konstfack">
                   <div className="item">
                       <Image
@@ -44,8 +62,6 @@ export default function Performances() {
                   <h3>A merging of Costumes, Voice & Transcendence <br />at Fashion for good Museum  </h3>
               </div>
               </Link>
-          </div>
-          <div className="performances">
               <Link href="performances/her">
                   <div className="item">
                       <Image
@@ -73,8 +89,6 @@ export default function Performances() {
                       <h3>Him <br />at Dotdotdot</h3>
                   </div>
               </Link>
-          </div>
-          <div className="performances">
               <Link href="performances/waiting-for-crescent-moon">
                   <div className="item">
                       <Image
@@ -100,26 +114,6 @@ export default function Performances() {
                           src={bioAspen}
                       />
                       <h3>Waiting for the crescent moon <br />at Bio Aspen</h3>
-                  </div>
-              </Link>
-          </div>
-          <div className="performances">
-              <Link href="performances/pearlnecklace">
-                  <div className="item">
-                      <Image
-                          alt="The Pearlnecklace"
-                          src={pearlnecklace}
-                      />
-                      <h3>The Pearlnecklace<br />”Jag klättrade ner i Ráns säng”</h3>
-                  </div>
-              </Link>
-              <Link href="performances/it-never-starts-font">
-                  <div className="item">
-                      <Image
-                          alt="It never starts, Thus, It never ends"
-                          src={neverStartsFont}
-                      />
-                      <h3>It never starts, Thus, It never ends<br />Font de la Mare de Déu</h3>
                   </div>
               </Link>
           </div>
